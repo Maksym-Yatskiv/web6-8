@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title> Лабораторна робота </title>
+        <link rel="stylesheet" href="styles.css" />
+        <link rel="stylesheet" href="styles_lab2.css" />
+        <script src="script_lab2.js" defer></script>
+    </head>
+    <body>
+
+        <header class="page-header">
+            <h1>Лабораторна робота №2 - Основи моделі DOM та події</h1>
+            <p>Студент: Яцків Максим | Група: КН-31 | Варіант: 21</p>
+        </header>
+        <ul class="lab-selection">
+            <li><a href="lab1.html"> Лабораторна робота  №1</a></li>
+            <li><a href="lab2.html"> Лабораторна робота  №2</a></li>
+            <li><a href="lab3.html"> Лабораторна робота  №3</a></li>
+        </ul>
+
+        <main class="container">
+            <section class="task-desc">
+                <h2>Завдання №1 (варіант 1)</h2>
+                <p>
+                На Вашій сторінці є поле вводу, у яке через кому вводяться назви країн. При натисканні на кнопку зробіть так, щоб ці країни записалися в список ul під поле (кожна країна – окремий li).
+                </p>
+            </section>
+
+            <section class="controls">
+                <button id="resultBtn" onclick={}>Додати до списку</button>
+            </section>
+
+            <section class="result">
+                <input type="text" id="countriesInput" placeholder="Введіть країни через кому">
+                <ul id="countriesList">
+
+                </ul>
+            </section>
+
+
+            <section class="task-desc">
+                <h2>Завдання №2 (варіант 8)</h2>
+                <p>
+                Дана таблиця. При натисканні на комірку, якщо в ній знаходиться число і воно від’ємне – комірка фарбується у колір1, якщо додатне число –у колір2, якщо текст –у колір3.
+                </p>
+            </section>
+
+            <section class="result">
+                <table id="dataTable" border="1">
+                    <tr>
+                        <td>-5</td>
+                        <td>10</td>
+                        <td>Hello</td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>-3</td>
+                        <td>World</td>
+                    </tr>
+                </table>
+            </section>
+        </main>
+
+    </body>
+</html>

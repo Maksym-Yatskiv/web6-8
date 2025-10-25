@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title> Лабораторна робота </title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script_lab3.js" defer></script>
+    </head>
+    <body>
+
+        <header class="page-header">
+            <h1>Лабораторна робота №3 - Основи ООП у JavaScript</h1>
+            <p>Студент: Яцків Максим | Група: КН-31 | Варіант: 21</p>
+        </header>
+        <ul class="lab-selection">
+            <li><a href="lab1.html"> Лабораторна робота  №1</a></li>
+            <li><a href="lab2.html"> Лабораторна робота  №2</a></li>
+            <li><a href="lab3.html"> Лабораторна робота  №3</a></li>
+        </ul>
+
+        <main class="container">
+            <section class="task-desc">
+                <h2>Завдання (варіант 9)</h2>
+                <p>
+                Базовий клас: Студент (поле: ім'я, середній бал s) <br>
+                Метод: Стипендія 3000 + 1000 ([s] -5) <br>
+                Нащадок: Магістр (поле - спеціальність) <br>
+                Зміни в нащадках: Збільшити стипендію на m грн. <br>
+                </p>
+            </section>
+
+            <section class="controls">
+                <button id="resultBtn" onclick={res()}>Вивести результат</button>
+            </section>
+
+            <section id="result" class="result">
+                <div class="classForms">
+                    <fieldset >
+                        <legend>Студент</legend>
+
+                        <div>
+                            <label for="name" >Ім'я:</label>
+                            <input id="studentName" type="text" name="name" required> <br>
+                        </div>
+
+                        <div>
+                            <label for="avgMark">Середній бал:</label>
+                            <input id="studentAvgMark" type="number" name="avgMark" required>
+                        </div>
+                        <div id="resStudent">
+                        </div>
+
+                    </fieldset>
+
+                    <fieldset >
+                        <legend>Магістр</legend>
+
+                        <div>
+                            <label for="name" >Ім'я:</label>
+                            <input id="masterName" type="text" name="name" required> <br>
+                        </div>
+
+                        <div>
+                            <label for="avgMark">Середній бал:</label>
+                            <input id="masterAvgMark" type="number" name="avgMark" required>
+                        </div>
+
+                        <div>
+                            <label for="specialty" >Спеціальність:</label>
+                            <input id="specialty" type="text" name="specialty" required> <br>
+                        </div>
+
+                        <div>
+                            <label for="incrScholarship" >Збільшення стипендії:</label>
+                            <input id="incrScholarship" type="number" name="incrScholarship" required> <br>
+                        </div>
+
+                        <div id="resMaster">
+                        </div>
+                    </fieldset>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>

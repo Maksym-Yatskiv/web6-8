@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title> Лабораторна робота </title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="script1.js" defer></script>
+    </head>
+    <body>
+
+        <header class="page-header">
+            <h1>Лабораторна робота №1 - Об'єкти та масиви</h1>
+            <p>Студент: Яцків Максим | Група: КН-31 | Варіант: 21</p>
+        </header>
+        <ul class="lab-selection">
+            <li><a href="lab1.html"> Лабораторна робота  №1</a></li>
+            <li><a href="lab2.html"> Лабораторна робота  №2</a></li>
+            <li><a href="lab3.html"> Лабораторна робота  №3</a></li>
+        </ul>
+
+        <main class="container">
+            <section class="task-desc">
+                <h2>Умова завдання (варіант 1)</h2>
+                <p>Створити масиви значень: ім’я друга, дата народження, номер телефону (допускаються пусті значення). За 3 дні потрібно відправити вітальну листівку, а в день народження - привітати іменинника особисто по телефону. Вивести повідомлення про необхідність відправлення листівки чи телефонного дзвінка. Вивести додаткове повідомлення, якщо номер телефона не вказано.</p>
+            </section>
+
+            <section class="controls">
+                <button id="resultBtn" onclick={checkBirthdays()}>Перевірити дні до дня народження</button>
+                <small class="hint">Натисніть, щоб оновити список.</small>
+            </section>
+
+            <section class="result">
+                <h2>Результати перевірки</h2>
+                <table id="friendsTable" class="friends-table">
+                    <tbody id="output">
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+    </body>
+</html>
